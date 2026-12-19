@@ -1,0 +1,6 @@
+aircraft_code,aircraft_category,available_aircraft,cargo_tonnes_per_flight,usd_per_hour,usable_hours_per_aircraft
+359,Airbus A350-900,1,16,9000,360
+627,Boeing 777-200 family,2,20,11000,360
+637,Boeing 777-300 family,3,22,11500,360
+820,Boeing 747-400F,1,95,17000,360
+882,Airbus A380-800,2,15,18500,360
